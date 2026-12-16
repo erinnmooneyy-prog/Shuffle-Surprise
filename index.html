@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Shuffle Surprise</title>
+  <script>
+    const trackIds = [
+      "2UH4rbT5WrO2sDCanZI0vX",
+      "3nPifd7hjanGVp02REhtlH",
+      "23HpBB4VRJQTLOB8mqCMx2",
+      "1qbmS6ep2hbBRaEZFpn7BX",
+      "2VNfJpwdEQBLyXajaa6LWT",
+      "4u6rcmlhDDgS0YAo8ZMI4a",
+      "67ncFJWaIbJdqZl1bpEppz",
+      "2mxQ3VWWk47YCo9RB2fkOk",
+      "4Hy0gtCY2V0j0cPzU0qXZ7",
+      "7dMU1llpBZRrAwi5he68Kq",
+      "6yOxL1xfPkv9Z9zvpNrMDU",
+      "4PKorFhOq9YfwOGJx0cOiJ"
+    ];
+    const id = trackIds[Math.floor(Math.random() * trackIds.length)];
+    const domain = "open." + "spotify." + "com";
+    window.location.replace("https://" + domain + "/track/" + id);
+  </script>
+</head>
+<body></body>
+</html>
