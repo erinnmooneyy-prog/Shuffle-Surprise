@@ -4,23 +4,25 @@
   <meta charset="utf-8">
   <title>Shuffle Surprise</title>
   <script>
-    const trackIds = [
-      "2UH4rbT5WrO2sDCanZI0vX",
-      "3nPifd7hjanGVp02REhtlH",
-      "23HpBB4VRJQTLOB8mqCMx2",
-      "1qbmS6ep2hbBRaEZFpn7BX",
-      "2VNfJpwdEQBLyXajaa6LWT",
-      "4u6rcmlhDDgS0YAo8ZMI4a",
-      "67ncFJWaIbJdqZl1bpEppz",
-      "2mxQ3VWWk47YCo9RB2fkOk",
-      "4Hy0gtCY2V0j0cPzU0qXZ7",
-      "7dMU1llpBZRrAwi5he68Kq",
-      "6yOxL1xfPkv9Z9zvpNrMDU",
-      "4PKorFhOq9YfwOGJx0cOiJ"
+    const songs = [
+      "2UH4rbT5WrO2sDCanZI0vX", // im alive michael franti
+      "3nPifd7hjanGVp02REhtlH", // my fun suki waterhouse
+      "23HpBB4VRJQTLOB8mqCMx2", // hippie sunshine kasabian
+      "1qbmS6ep2hbBRaEZFpn7BX", // man i need olivia dean
+      "2VNfJpwdEQBLyXajaa6LWT", // burning down the house talking heads
+      "4u6rcmlhDDgS0YAo8ZMI4a", // wild wild life talking heads
+      "67ncFJWaIbJdqZl1bpEppz", // movin on up primal scream
+      "2mxQ3VWWk47YCo9RB2fkOk", // god gave me feet for dancing ezra collective
+      "4Hy0gtCY2V0j0cPzU0qXZ7", // ajala ezra collective
+      "7dMU1llpBZRrAwi5he68Kq", // glue fickle friends
+      "6yOxL1xfPkv9Z9zvpNrMDU", // i think i like you the band camino
+      "4PKorFhOq9YfwOGJx0cOiJ"  // lets get married bleachers (no comma before // on the last one!)
     ];
-    const id = trackIds[Math.floor(Math.random() * trackIds.length)];
+
+    const pick = songs[Math.floor(Math.random() * songs.length)];
+    const cleanId = pick.split("/track/").pop().split("?")[0].trim();
     const domain = "open." + "spotify." + "com";
-    window.location.replace("https://" + domain + "/track/" + id);
+    window.location.replace("https://" + domain + "/track/" + cleanId);
   </script>
 </head>
 <body></body>
